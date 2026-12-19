@@ -8,7 +8,9 @@
 
 | Включенный Normal Mapping (8 источников света) | Без рельефа / Сравнение освещения |
 | :---: | :---: |
-| ![Режим с рельефом](<img width="1279" height="749" alt="Снимок экрана 2026-12-19 214234" src="https://github.com/user-attachments/assets/f2087f2d-fc8c-4fa6-9aae-975d01b784f8" />) | ![Режим без рельефа](<img width="1281" height="747" alt="Снимок экрана 2026-12-19 214223" src="https://github.com/user-attachments/assets/365f43e2-c86a-4918-b597-31178c3526fe" />) |
+| <img width="1281" height="747" alt="Снимок экрана 2026-12-19 214223" src="https://github.com/user-attachments/assets/3275b915-6855-4959-a87f-d2b009cde30d" />
+ | <img width="1279" height="749" alt="Снимок экрана 2026-12-19 214234" src="https://github.com/user-attachments/assets/fff0439a-37d2-4c4d-8c74-db59d10d3b27" />
+ |
 
 *(Примечание: перетащите ваши скриншоты прямо в редактор README на GitHub, чтобы заменить ссылки выше на реальные изображения).*
 
