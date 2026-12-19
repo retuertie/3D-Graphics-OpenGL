@@ -1,0 +1,7 @@
+Package: glm
+Version: 1.0.3
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 7caec51e6638090654aeae60bd13d161b50fc5d767d532e7670bf705153a49fb
+Description: OpenGL Mathematics (GLM)

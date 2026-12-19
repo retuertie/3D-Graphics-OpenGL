@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="2д графика/2д графика.vcxproj" Id="fd755718-dc19-4da7-9204-694a0ab3d00c" />
+</Solution>

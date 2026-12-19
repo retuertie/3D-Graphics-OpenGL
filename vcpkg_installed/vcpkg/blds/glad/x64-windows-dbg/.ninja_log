@@ -1,0 +1,8 @@
+# ninja log v7
+5	983	8173492899696042	include/glad/glad.h	68fcebb8b858c021
+5	983	8173492899696042	src/glad.c	68fcebb8b858c021
+5	983	8173492899696042	C:/Users/senya/source/repos/2д графика/vcpkg_installed/vcpkg/blds/glad/x64-windows-dbg/include/glad/glad.h	68fcebb8b858c021
+5	983	8173492899696042	C:/Users/senya/source/repos/2д графика/vcpkg_installed/vcpkg/blds/glad/x64-windows-dbg/src/glad.c	68fcebb8b858c021
+983	1473	8173492900235924	CMakeFiles/glad.dir/src/glad.c.obj	2c00a541f670b3a1
+1474	1555	8173492905137890	glad.lib	30d42db845e541e9
+1555	1604	8173492905952967	CMakeFiles/install.util	217c17fc3bddd8fe
